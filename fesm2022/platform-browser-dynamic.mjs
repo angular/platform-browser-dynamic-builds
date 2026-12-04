@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.3.2+sha-9be336d
+ * @license Angular v22.3.2+sha-91b901a
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -9,7 +9,7 @@ import { Version, ViewEncapsulation, Injector, Compiler, Injectable, createPlatf
 import { CompilerConfig, ResourceLoader } from '@angular/compiler';
 import { platformBrowser } from '@angular/platform-browser';
 
-const VERSION = /* @__PURE__ */new Version('22.3.2+sha-9be336d');
+const VERSION = /* @__PURE__ */new Version('22.3.2+sha-91b901a');
 
 const COMPILER_PROVIDERS = [{
   provide: Compiler,
@@ -92,7 +92,7 @@ class ResourceLoaderImpl extends ResourceLoader {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2+sha-9be336d",
+    version: "22.3.2+sha-91b901a",
     ngImport: i0,
     type: ResourceLoaderImpl,
     deps: null,
@@ -100,14 +100,14 @@ class ResourceLoaderImpl extends ResourceLoader {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.2+sha-9be336d",
+    version: "22.3.2+sha-91b901a",
     ngImport: i0,
     type: ResourceLoaderImpl
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2+sha-9be336d",
+  version: "22.3.2+sha-91b901a",
   ngImport: i0,
   type: ResourceLoaderImpl,
   decorators: [{
